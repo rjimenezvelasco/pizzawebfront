@@ -1,1 +1,23 @@
 /* You can add global styles to this file, and also import other style files */
+/* Fondo global de la página */
+body {
+  background-color: #000;
+  margin: 0;
+}
+
+/* Contenedor principal (Angular suele usar esto) */
+app-root, 
+main, 
+.container {
+  background-color: #2a2929;
+}
+
+/* Navbar (ya lo tienes oscuro, pero lo refuerzo) */
+nav {
+  background-color: #000;
+}
+
+/* Carrusel */
+.carousel {
+  background-color: #000;
+}

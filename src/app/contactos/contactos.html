@@ -1,0 +1,18 @@
+<h2>Lista de Contactos</h2>
+<div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+<table *ngIf="!errorMessage">
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Email</th>
+      <th>Contraseña</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let contacto of contactos">
+      <td>{{ contacto.nombre }}</td>
+      <td>{{ contacto.email }}</td>
+      <td>{{ contacto.contrasena }}</td>
+    </tr>
+  </tbody>
+</table>

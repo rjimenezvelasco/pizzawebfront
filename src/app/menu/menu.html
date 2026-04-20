@@ -1,0 +1,9 @@
+<nav class="menubar" role="navigation" aria-label="Menú principal">
+  <ul class="menu-list">
+    @for (item of menuItems; track item.route) {
+      <li class="menu-item">
+        <a [routerLink]="item.route" class="menu-link">{{ item.label }}</a>
+      </li>
+    }
+  </ul>
+</nav>

@@ -1,0 +1,47 @@
+.about-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  gap: 20px;
+  align-items: center;
+}
+
+.image-section {
+  flex: 1;
+}
+
+.pizzeria-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.text-section {
+  flex: 1;
+  padding-left: 20px;
+}
+
+.text-section h2 {
+  color: #fefefe;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.text-section p {
+  line-height: 1.6;
+  color: #d7d5d5;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+  }
+
+  .text-section {
+    padding-left: 0;
+    padding-top: 20px;
+  }
+}

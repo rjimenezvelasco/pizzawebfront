@@ -1,0 +1,15 @@
+<div class="carousel">
+  <div class="carousel-container">
+    <img [src]="images[currentIndex].src" [alt]="images[currentIndex].alt" class="carousel-image">
+  </div>
+  <button class="carousel-btn prev" (click)="prevSlide()">&#10094;</button>
+  <button class="carousel-btn next" (click)="nextSlide()">&#10095;</button>
+  <div class="carousel-indicators">
+    <span
+      class="indicator"
+      [class.active]="i === currentIndex"
+      (click)="currentIndex = i"
+      *ngFor="let image of images; let i = index">
+    </span>
+  </div>
+</div>

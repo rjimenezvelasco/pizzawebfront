@@ -1,0 +1,22 @@
+<header class="header-container">
+  <!-- Social Media Links -->
+  <nav class="social-links" aria-label="Redes sociales">
+    @for (link of socialLinks; track link.icon) {
+      <a [href]="link.url" [title]="link.label" target="_blank" rel="noopener noreferrer" class="social-icon">
+        <i class="fab" [ngClass]="'fa-' + link.icon"></i>
+        <span class="sr-only">{{ link.label }}</span>
+      </a>
+    }
+  </nav>
+
+  <!-- Logo y Título -->
+  <div class="logo-section">
+    <h1 class="logo-title">
+      <span class="pizza-emoji">🍕</span>
+      La Bouna Pizza
+    </h1>
+  </div>
+
+  <!-- Spacer -->
+  <div class="spacer"></div>
+</header>
